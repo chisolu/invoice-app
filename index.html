@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2 class="title">This is Sales Book and Credit Book for Everyone <hr></h2>
+            <div class="sales-invoice">
+                <table id="inputTable"  class="sales-book">
+                <tr>
+                    <th>S/NO</th>
+                    <th>Date</th>
+                    <th>Phone No</th>
+                    <th>Customer <br>Name/Address</th>
+                    <th>Invoice <br>Number</th>
+                    <th>Folio/LF</th>
+                    <th>Expenses</th>                   
+                    <th>Amount(UGX)</th>                   
+                    <th>Credit Sales</th>                   
+                </tr>
+                <tr class="num" id="row">            
+                    <td><input type="number" class="sno"></td>
+                    <td><input type="date" class="date1" id="date"></td>
+                    <td><input type="text" class="phone-no1" id="phone"></td>
+                    <td><input type="text" class="customer1" id="customer"></td>
+                    <td><input type="text" class="invoice-no1" id="invoice"></td>
+                    <td><input type="text" class="folio1" id="folio"></td>
+                    <td><input type="text" class="expences" id="expenses"></td>
+                    <td><input type="text" class="amount" id="amount"></td>
+                    <td><input type="text" class="credit" id="credit"></td><br><br>
+
+                    <td>
+                        <button class="save-btn" onclick="formSubmit()">Save</button>             
+                    </td>            
+                </tr>
+                </table>
+            </div>
+                <div id="savedDataList"></div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
